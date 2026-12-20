@@ -1,0 +1,9 @@
+{
+  "title": "ARGUS Frontier Agents",
+  "schemaVersion": 39,
+  "panels": [
+    {"type": "stat", "title": "Agents PASS", "targets": [{"refId": "A", "expr": "argus_agents_pass"}]},
+    {"type": "stat", "title": "Alerts raised", "targets": [{"refId": "A", "expr": "argus_alerts_total"}]},
+    {"type": "table", "title": "Agent log", "targets": [{"refId": "A", "expr": "argus_agent_status"}]}
+  ]
+}
