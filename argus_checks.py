@@ -2,14 +2,9 @@
 import json
 import os
 
-INDUSTRIES = [
-    "Oil", "Shipping / Ports", "Aircraft MRO", "Aerospace", "Telecommunication",
-    "Space / Mission Control", "Yachts", "Resorts", "Hotels", "Fashion", "Retail",
-    "Medical AI", "Energy Storage / Transmission", "Travel / Tourism", "Restaurants",
-    "Surveillance / Flight Tracking", "UAV / Drone", "Defence Electronics",
-]
+INDUSTRIES = ['Oil', 'Shipping / Ports', 'Aircraft MRO', 'Aerospace', 'Telecommunication', 'Space / Mission Control', 'Yachts', 'Resorts', 'Hotels', 'Fashion', 'Retail', 'Medical AI', 'Energy Storage / Transmission', 'Travel / Tourism', 'Restaurants', 'Surveillance / Flight Tracking', 'UAV / Drone', 'Defence Electronics', 'Petrol', 'Offshore', 'Gas / LNG', 'Mining', 'Metals / Critical Minerals', 'Renewable Energy', 'Nuclear', 'Marine / Cruise', 'Yacht / Car-Yacht Dealing', 'Deep Sea', 'Hotel', 'Islands', 'Mansion', 'Race Tracks / F1', 'Production Houses', 'Textile', 'Civil Architecture / Engineering', 'Manufacturing', 'Automotive / EV', 'Aircraft Design / CAD', 'Aerodynamics / CFD', 'Aviation Communication', 'Air Traffic Management', 'UAV / Drone / Robotics', 'Cockpit Avionics', 'Earth Observation / GIS', 'Cosmic Radiation', 'Radar Systems', 'Satellite Communications', '5G / Open RAN', 'System on Chip (SoC)', 'Hardware / IoT / VLSI / Chip Design', 'Mobile / Edge AI', 'Spatial Digital Twins', 'Agentic AI / Multi-Agent', 'Observability / Security', 'Computer Vision', 'GenAI', 'ML Engineering', 'AI Safety', 'B2B Micro-SaaS', 'E-Commerce', 'Transmedia / EdTech', 'Growth / Revenue Analytics', 'Bioinformatics / Genomics', 'Bio Instrumentation', 'Water / Desalination', 'Hydrology']
 SKILLS = ["First Principles", "Computational", "Observation", "Constraint",
-          "Decision", "Economic", "Risk"]
+          "Decision", "Economic", "Risk", "Systems", "Abstraction", "Trade-off"]
 ROLES = ["Chief Agent", "Research Agent", "Frontier Engineer Agent", "CV/ML Agent",
          "Observation Agent", "Creative Agent", "GTM Agent"]
 
