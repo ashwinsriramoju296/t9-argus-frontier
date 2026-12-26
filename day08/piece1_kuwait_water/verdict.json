@@ -1,0 +1,17 @@
+{
+  "piece": "WATERSURGE",
+  "alert": true,
+  "fired_rules": [
+    "dry_days>=3 and pm2_5>=50.0"
+  ],
+  "dry_days": 5,
+  "pm2_5_ug_m3": 68.7,
+  "pm10_ug_m3": 74.0,
+  "temp_c": 19.8,
+  "solar_kwh_m2_day": 3.5909,
+  "solar_below_threshold": true,
+  "risk_level": "HIGH",
+  "decision": "Pre-position 72h backup water storage, raise intake filter watch, pause outdoor works",
+  "risk_killed": "The assumption that winter rain refills storage and clears dust",
+  "next_action": "Send intake filter and reservoir order to plant chief before 18:00 local"
+}
