@@ -1,0 +1,49 @@
+{
+  "uid": "argus-d08-yardmargin",
+  "title": "ARGUS D08 YARDMARGIN (Monaco / EU) - simulated deployment",
+  "tags": ["argus", "track9", "day08", "simulated deployment"],
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5m",
+  "time": {"from": "now-24h", "to": "now"},
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "Alert state (wave>=1.0m OR precip>=5mm OR temp<=5C)",
+      "gridPos": {"h": 6, "w": 8, "x": 0, "y": 0},
+      "targets": [{"refId": "A", "expr": "argus_yardmargin_alert", "datasource": {"type": "prometheus", "uid": "argus"}}],
+      "fieldConfig": {"defaults": {"thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 1}]}}}
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "Wave height m vs viewing line 1.0",
+      "gridPos": {"h": 8, "w": 8, "x": 8, "y": 0},
+      "targets": [{"refId": "A", "expr": "argus_yardmargin_wave_height_m", "datasource": {"type": "prometheus", "uid": "argus"}}],
+      "fieldConfig": {"defaults": {"thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 1.0}]}}}
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Temperature C vs fire line 5",
+      "gridPos": {"h": 8, "w": 8, "x": 16, "y": 0},
+      "targets": [{"refId": "A", "expr": "argus_yardmargin_temp_c", "datasource": {"type": "prometheus", "uid": "argus"}}]
+    },
+    {
+      "id": 4,
+      "type": "gauge",
+      "title": "BTC USD wealth proxy vs hold line 30000",
+      "gridPos": {"h": 7, "w": 8, "x": 0, "y": 8},
+      "targets": [{"refId": "A", "expr": "argus_yardmargin_btc_usd", "datasource": {"type": "prometheus", "uid": "argus"}}],
+      "fieldConfig": {"defaults": {"min": 0, "max": 100000, "thresholds": {"mode": "absolute", "steps": [{"color": "red", "value": null}, {"color": "green", "value": 30000}]}}}
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "EUR per USD (Frankfurter / ECB)",
+      "gridPos": {"h": 7, "w": 16, "x": 8, "y": 8},
+      "targets": [{"refId": "A", "expr": "argus_yardmargin_eur_per_usd", "datasource": {"type": "prometheus", "uid": "argus"}}]
+    }
+  ]
+}
