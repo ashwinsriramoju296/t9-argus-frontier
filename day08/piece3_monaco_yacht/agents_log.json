@@ -1,0 +1,44 @@
+[
+  {
+    "role": "Research",
+    "input": "Monaco yacht dealing, hotel and revenue brief",
+    "action": "State the fusion line",
+    "output": "Yacht viewing and hotel guest night share one guest and one weather window, so one watch sets one price (EU tourism receipts 432.2 billion USD, 2019)",
+    "status": "OK"
+  },
+  {
+    "role": "Data",
+    "input": "Open-Meteo marine and forecast Monaco, Frankfurter FX, CoinGecko",
+    "action": "Fetch and store real readings",
+    "output": "wave 0.42 m, period 3.80 s; temp 13.1 C, precip 0.00 mm, wind 3.6 km/h; EUR 0.93502 per USD (2026-12-24); BTC 49,110 USD",
+    "status": "OK"
+  },
+  {
+    "role": "Model",
+    "input": "Wave, precip, temp and buyer proxy vs thresholds",
+    "action": "Score the fire rule and buyer hold",
+    "output": "wave 0.42<1.0 m, precip 0.0<5.0 mm, temp 13.1>5.0 C -> alert=False; BTC buy/hold line 30000 -> buyer_hold=False",
+    "status": "OK"
+  },
+  {
+    "role": "Observe",
+    "input": "Weather, FX and wealth proxy at watch time",
+    "action": "Check the reading holds and feed is live",
+    "output": "Marine and forecast time 09:30 UTC; FX date 2026-12-24 (last ECB business day); CoinGecko last_updated_at 1798277523; all feeds live",
+    "status": "OK"
+  },
+  {
+    "role": "Red Team",
+    "input": "Try to break the hold-price call",
+    "action": "Look for the reason to discount",
+    "output": "Winter week with 13.1 C and 0.42 m wave is sellable for indoor dockside viewings; BTC at 49,110 USD is above the 30,000 hold line, so no forced discount",
+    "status": "OK"
+  },
+  {
+    "role": "Chief",
+    "input": "Agent outputs and verdict",
+    "action": "Make the call",
+    "output": "Decision: Keep viewing window open and hold price; no discount | Risk killed: Unneeded 10% discount that gives away about 1,200 EUR per package | Next action: Re-read wave, temp and BTC proxy at next 6h window",
+    "status": "CLEAR"
+  }
+]
