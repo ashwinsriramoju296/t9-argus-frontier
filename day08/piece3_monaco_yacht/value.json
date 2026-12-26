@@ -1,0 +1,19 @@
+{
+  "piece": "YARDMARGIN",
+  "label": "simulated deployment",
+  "country": "Monaco / EU",
+  "currency": "EUR",
+  "thresholds": {
+    "wave_height_fire_m": 1.0,
+    "precip_fire_mm": 5.0,
+    "temp_low_fire_c": 5.0,
+    "btc_hold_line_usd": 30000
+  },
+  "fire_rule": "FIRE when wave_height >= 1.0 m OR precip >= 5 mm OR temp <= 5 C (sea-trial and viewing window loss). Wealth proxy below 30,000 USD BTC flags buyer hold.",
+  "money": {
+    "buyer_archetype": "Monaco yacht dealership principal and boutique hotel revenue director (joint charter-viewing package)",
+    "price_eur_per_year": 12000,
+    "usd_per_eur": 1.069,
+    "price_usd_per_year": 12834
+  }
+}
