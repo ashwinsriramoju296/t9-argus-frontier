@@ -1,0 +1,52 @@
+{
+  "uid": "argus-d08-watersurge",
+  "title": "ARGUS D08 WATERSURGE (Kuwait) - simulated deployment",
+  "tags": ["argus", "track9", "day08", "simulated deployment"],
+  "schemaVersion": 39,
+  "version": 1,
+  "refresh": "5m",
+  "time": {"from": "now-24h", "to": "now"},
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "Alert state (dry_days>=3 AND pm2_5>=50)",
+      "gridPos": {"h": 6, "w": 6, "x": 0, "y": 0},
+      "targets": [{"refId": "A", "expr": "argus_watersurge_alert", "datasource": {"type": "prometheus", "uid": "argus"}}],
+      "fieldConfig": {"defaults": {"thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 1}]}}}
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "PM2.5 ug/m3 vs fire line 50",
+      "gridPos": {"h": 8, "w": 9, "x": 6, "y": 0},
+      "targets": [{"refId": "A", "expr": "argus_watersurge_pm2_5_ug_m3", "datasource": {"type": "prometheus", "uid": "argus"}}],
+      "fieldConfig": {"defaults": {"thresholds": {"mode": "absolute", "steps": [{"color": "green", "value": null}, {"color": "red", "value": 50}]}}}
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "Dry days count vs fire line 3",
+      "gridPos": {"h": 8, "w": 9, "x": 15, "y": 0},
+      "targets": [{"refId": "A", "expr": "argus_watersurge_dry_days", "datasource": {"type": "prometheus", "uid": "argus"}}]
+    },
+    {
+      "id": 4,
+      "type": "gauge",
+      "title": "Solar kWh/m2/day (low margin line 4)",
+      "gridPos": {"h": 7, "w": 8, "x": 0, "y": 8},
+      "targets": [{"refId": "A", "expr": "argus_watersurge_solar_kwh_m2_day", "datasource": {"type": "prometheus", "uid": "argus"}}],
+      "fieldConfig": {"defaults": {"min": 0, "max": 8, "thresholds": {"mode": "absolute", "steps": [{"color": "orange", "value": null}, {"color": "green", "value": 4}]}}}
+    },
+    {
+      "id": 5,
+      "type": "timeseries",
+      "title": "Temperature C and RH %",
+      "gridPos": {"h": 7, "w": 16, "x": 8, "y": 8},
+      "targets": [
+        {"refId": "A", "expr": "argus_watersurge_temp_c", "datasource": {"type": "prometheus", "uid": "argus"}},
+        {"refId": "B", "expr": "argus_watersurge_rh_pct", "datasource": {"type": "prometheus", "uid": "argus"}}
+      ]
+    }
+  ]
+}
