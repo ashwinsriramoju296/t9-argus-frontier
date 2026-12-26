@@ -1,0 +1,20 @@
+{
+  "piece": "WATERSURGE",
+  "label": "simulated deployment",
+  "country": "Kuwait",
+  "currency": "KWD",
+  "thresholds": {
+    "dry_days_fire": 3,
+    "pm2_5_fire_ug_m3": 50.0,
+    "pm10_fire_ug_m3": 150.0,
+    "temp_fire_c": 45.0,
+    "solar_low_kwh_m2_day": 4.0
+  },
+  "fire_rule": "FIRE when dry_days >= 3 AND pm2_5 >= 50 ug/m3 (drought-dust intake stress). Also FIRE when pm10 >= 150 or temp >= 45.",
+  "money": {
+    "buyer_archetype": "Desalination plant operations chief (Kuwait Ministry of Electricity, Water and Renewable Energy)",
+    "price_kwd_per_year": 1850,
+    "usd_per_kwd": 3.263,
+    "price_usd_per_year": 6037
+  }
+}
