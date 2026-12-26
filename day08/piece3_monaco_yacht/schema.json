@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "YARDMARGIN readings",
+  "type": "object",
+  "required": ["piece", "label", "location", "fetched_at_utc", "open_meteo", "marine", "fx", "wealth_proxy", "world_bank"],
+  "properties": {
+    "piece": {"const": "YARDMARGIN"},
+    "label": {"const": "simulated deployment"},
+    "location": {"type": "string"},
+    "fetched_at_utc": {"type": "string"},
+    "open_meteo": {
+      "type": "object",
+      "required": ["time", "temp_c", "precip_mm", "wind_kmh"],
+      "properties": {
+        "time": {"type": "string"},
+        "temp_c": {"type": "number"},
+        "precip_mm": {"type": "number"},
+        "wind_kmh": {"type": "number"}
+      }
+    },
+    "marine": {
+      "type": "object",
+      "required": ["time", "wave_height_m", "wave_period_s"],
+      "properties": {
+        "time": {"type": "string"},
+        "wave_height_m": {"type": "number"},
+        "wave_period_s": {"type": "number"}
+      }
+    },
+    "fx": {
+      "type": "object",
+      "required": ["date", "eur_per_usd"],
+      "properties": {
+        "date": {"type": "string"},
+        "eur_per_usd": {"type": "number"}
+      }
+    },
+    "wealth_proxy": {
+      "type": "object",
+      "required": ["btc_usd", "eth_usd", "last_updated_at"],
+      "properties": {
+        "btc_usd": {"type": "number"},
+        "eth_usd": {"type": "number"},
+        "last_updated_at": {"type": "integer"}
+      }
+    },
+    "world_bank": {
+      "type": "object",
+      "required": ["eu_tourism_receipts_usd_2019"],
+      "properties": {
+        "eu_tourism_receipts_usd_2019": {"type": "number"}
+      }
+    }
+  }
+}
