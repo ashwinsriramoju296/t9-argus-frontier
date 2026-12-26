@@ -1,0 +1,19 @@
+{
+  "piece": "SEAWATCH",
+  "label": "simulated deployment",
+  "country": "Bahrain",
+  "currency": "BHD",
+  "thresholds": {
+    "wave_height_fire_m": 1.5,
+    "gust_fire_kmh": 40.0,
+    "kp_fire": 5,
+    "quake_mag_fire": 6.0
+  },
+  "fire_rule": "FIRE when wave_height >= 1.5 m OR gust >= 40 km/h OR Kp >= 5 OR quake max mag >= 6.0 (offshore work window and subsea cable-landing risk).",
+  "money": {
+    "buyer_archetype": "Offshore EPC and subsea telecom cable-landing operations chief (Bahrain)",
+    "price_bhd_per_year": 3600,
+    "usd_per_bhd": 2.660,
+    "price_usd_per_year": 9574
+  }
+}
