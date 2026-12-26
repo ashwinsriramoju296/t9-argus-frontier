@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SEAWATCH readings",
+  "type": "object",
+  "required": ["piece", "label", "location", "fetched_at_utc", "open_meteo", "marine", "space_weather", "usgs", "world_bank"],
+  "properties": {
+    "piece": {"const": "SEAWATCH"},
+    "label": {"const": "simulated deployment"},
+    "location": {"type": "string"},
+    "fetched_at_utc": {"type": "string"},
+    "open_meteo": {
+      "type": "object",
+      "required": ["time", "temp_c", "wind_kmh", "gust_kmh"],
+      "properties": {
+        "time": {"type": "string"},
+        "temp_c": {"type": "number"},
+        "wind_kmh": {"type": "number"},
+        "gust_kmh": {"type": "number"}
+      }
+    },
+    "marine": {
+      "type": "object",
+      "required": ["time", "wave_height_m", "wave_period_s", "wave_direction_deg"],
+      "properties": {
+        "time": {"type": "string"},
+        "wave_height_m": {"type": "number"},
+        "wave_period_s": {"type": "number"},
+        "wave_direction_deg": {"type": "number"}
+      }
+    },
+    "space_weather": {
+      "type": "object",
+      "required": ["time", "kp_index", "kp"],
+      "properties": {
+        "time": {"type": "string"},
+        "kp_index": {"type": "number"},
+        "kp": {"type": "string"}
+      }
+    },
+    "usgs": {
+      "type": "object",
+      "required": ["count", "max_mag", "max_place"],
+      "properties": {
+        "count": {"type": "integer"},
+        "max_mag": {"type": "number"},
+        "max_place": {"type": "string"}
+      }
+    },
+    "world_bank": {
+      "type": "object",
+      "required": ["gdp_usd_2025", "fixed_broadband_per_100_2025", "fx_bhd_per_usd_2025"],
+      "properties": {
+        "gdp_usd_2025": {"type": "number"},
+        "fixed_broadband_per_100_2025": {"type": "number"},
+        "fx_bhd_per_usd_2025": {"type": "number"}
+      }
+    }
+  }
+}
