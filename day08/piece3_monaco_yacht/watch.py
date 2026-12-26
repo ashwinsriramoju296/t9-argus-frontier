@@ -83,7 +83,7 @@ def run_agents(readings, value):
             "Research",
             "Monaco yacht dealing, hotel and revenue brief",
             "State the fusion line",
-            "Yacht viewing and hotel guest night share one guest and one weather window, so one watch sets one price (EU tourism receipts %s USD, 2019)" % round(readings["world_bank"]["eu_tourism_receipts_usd_2019"] / 1e9, 1) + "B",
+            "Yacht viewing and hotel guest night share one guest and one weather window, so one watch sets one price (EU tourism receipts %s billion USD, 2019)" % round(readings["world_bank"]["eu_tourism_receipts_usd_2019"] / 1e9, 1),
         ),
         agent_step(
             "Data",
