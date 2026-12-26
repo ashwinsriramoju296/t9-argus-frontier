@@ -1,0 +1,33 @@
+{
+  "piece": "YARDMARGIN",
+  "label": "simulated deployment",
+  "location": "Monaco, 43.74N 7.42E (EU pricing)",
+  "fetched_at_utc": "2026-12-26T09:32Z",
+  "open_meteo": {
+    "source": "Open-Meteo forecast API",
+    "time": "2026-12-26T09:30",
+    "temp_c": 13.1,
+    "precip_mm": 0.0,
+    "wind_kmh": 3.6
+  },
+  "marine": {
+    "source": "Open-Meteo marine API",
+    "time": "2026-12-26T09:30",
+    "wave_height_m": 0.42,
+    "wave_period_s": 3.8
+  },
+  "fx": {
+    "source": "Frankfurter (ECB reference rates)",
+    "date": "2026-12-24",
+    "eur_per_usd": 0.93502
+  },
+  "wealth_proxy": {
+    "source": "CoinGecko simple price",
+    "btc_usd": 49110,
+    "eth_usd": 1568.78,
+    "last_updated_at": 1798277523
+  },
+  "world_bank": {
+    "eu_tourism_receipts_usd_2019": 432150008319.399
+  }
+}
