@@ -1,0 +1,14 @@
+{
+  "piece": "SEAWATCH",
+  "alert": false,
+  "fired_rules": [],
+  "wave_height_m": 0.04,
+  "wave_period_s": 2.55,
+  "gust_kmh": 11.5,
+  "kp_index": 0,
+  "quake_max_mag": 5.5,
+  "risk_level": "LOW",
+  "decision": "Hold offshore and cable-landing schedule; no shutdown",
+  "risk_killed": "False alarm shutdown cost (about 3,600 BHD per idle day)",
+  "next_action": "Keep 6h watch; re-read wave, gust and Kp at 15:30 UTC"
+}
