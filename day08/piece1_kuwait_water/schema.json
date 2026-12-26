@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WATERSURGE readings",
+  "type": "object",
+  "required": ["piece", "label", "location", "fetched_at_utc", "nasa_power", "open_meteo", "air_quality", "world_bank"],
+  "properties": {
+    "piece": {"const": "WATERSURGE"},
+    "label": {"const": "simulated deployment"},
+    "location": {"type": "string"},
+    "fetched_at_utc": {"type": "string"},
+    "nasa_power": {
+      "type": "object",
+      "required": ["precip_mm_day", "t2m_c", "rh2m_pct", "solar_kwh_m2_day"],
+      "properties": {
+        "precip_mm_day": {"type": "object", "additionalProperties": {"type": "number"}},
+        "t2m_c": {"type": "object", "additionalProperties": {"type": "number"}},
+        "rh2m_pct": {"type": "object", "additionalProperties": {"type": "number"}},
+        "solar_kwh_m2_day": {"type": "object", "additionalProperties": {"type": "number"}}
+      }
+    },
+    "open_meteo": {
+      "type": "object",
+      "required": ["time", "temp_c", "rh_pct", "precip_mm", "wind_kmh"],
+      "properties": {
+        "time": {"type": "string"},
+        "temp_c": {"type": "number"},
+        "rh_pct": {"type": "number"},
+        "precip_mm": {"type": "number"},
+        "wind_kmh": {"type": "number"}
+      }
+    },
+    "air_quality": {
+      "type": "object",
+      "required": ["time", "pm2_5_ug_m3", "pm10_ug_m3", "dust_ug_m3"],
+      "properties": {
+        "time": {"type": "string"},
+        "pm2_5_ug_m3": {"type": "number"},
+        "pm10_ug_m3": {"type": "number"},
+        "dust_ug_m3": {"type": "number"}
+      }
+    },
+    "world_bank": {
+      "type": "object",
+      "required": ["freshwater_withdrawals_bcm_2022", "electricity_access_pct_2024", "fx_kwd_per_usd_2025"],
+      "properties": {
+        "freshwater_withdrawals_bcm_2022": {"type": "number"},
+        "electricity_access_pct_2024": {"type": "number"},
+        "fx_kwd_per_usd_2025": {"type": "number"}
+      }
+    }
+  }
+}
