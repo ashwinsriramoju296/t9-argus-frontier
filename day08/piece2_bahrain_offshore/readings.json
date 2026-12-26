@@ -1,0 +1,37 @@
+{
+  "piece": "SEAWATCH",
+  "label": "simulated deployment",
+  "location": "Bahrain, 26.07N 50.55E",
+  "fetched_at_utc": "2026-12-26T09:32Z",
+  "open_meteo": {
+    "source": "Open-Meteo forecast API",
+    "time": "2026-12-26T09:30",
+    "temp_c": 21.4,
+    "wind_kmh": 4.5,
+    "gust_kmh": 11.5
+  },
+  "marine": {
+    "source": "Open-Meteo marine API",
+    "time": "2026-12-26T09:30",
+    "wave_height_m": 0.04,
+    "wave_period_s": 2.55,
+    "wave_direction_deg": 354
+  },
+  "space_weather": {
+    "source": "NOAA SWPC planetary K index 1m",
+    "time": "2026-12-26T09:26",
+    "kp_index": 0,
+    "kp": "0Z"
+  },
+  "usgs": {
+    "source": "USGS all_day earthquakes feed",
+    "count": 257,
+    "max_mag": 5.5,
+    "max_place": "199 km N of Palu, Indonesia"
+  },
+  "world_bank": {
+    "gdp_usd_2025": 48965725531.9149,
+    "fixed_broadband_per_100_2025": 11.441266889466,
+    "fx_bhd_per_usd_2025": 0.376
+  }
+}
