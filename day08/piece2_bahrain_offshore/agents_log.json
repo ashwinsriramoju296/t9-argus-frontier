@@ -1,0 +1,44 @@
+[
+  {
+    "role": "Research",
+    "input": "Bahrain offshore and subsea telecom brief",
+    "action": "State the fusion line",
+    "output": "Offshore EPC work and subsea cable landings share one sea-state and space-weather window (fixed broadband 11.44 per 100, 2025)",
+    "status": "OK"
+  },
+  {
+    "role": "Data",
+    "input": "Open-Meteo marine and forecast, NOAA SWPC Kp, USGS all-day feed",
+    "action": "Fetch and store real readings",
+    "output": "wave 0.04 m, period 2.55 s, dir 354 deg; wind 4.5 km/h, gust 11.5 km/h; Kp 0 (0Z) at 09:26 UTC; USGS 257 quakes, max M5.5 Indonesia",
+    "status": "OK"
+  },
+  {
+    "role": "Model",
+    "input": "Wave, gust, Kp and quake vs thresholds",
+    "action": "Score the fire rule",
+    "output": "wave 0.04<1.5 m, gust 11.5<40.0 km/h, Kp 0<5, quake 5.5<6.0 -> alert=False",
+    "status": "OK"
+  },
+  {
+    "role": "Observe",
+    "input": "Remote link health and sea-state at watch time",
+    "action": "Check that the quiet reading is not a feed outage",
+    "output": "Marine API returned period 2.55 s and direction 354 deg, so feed is live; Kp feed time 09:26 UTC, 4 min stale",
+    "status": "OK"
+  },
+  {
+    "role": "Red Team",
+    "input": "Try to break the no-alert call",
+    "action": "Look for the hidden risk in a calm sea",
+    "output": "Cable landing depends on ship and shore power, not sea only; land quake risk is low at M5.5 and distant, so no hidden trigger",
+    "status": "OK"
+  },
+  {
+    "role": "Chief",
+    "input": "Agent outputs and verdict",
+    "action": "Make the call",
+    "output": "Decision: Hold offshore and cable-landing schedule; no shutdown | Risk killed: False alarm shutdown cost (about 3,600 BHD per idle day) | Next action: Keep 6h watch; re-read wave, gust and Kp at 15:30 UTC",
+    "status": "CLEAR"
+  }
+]
