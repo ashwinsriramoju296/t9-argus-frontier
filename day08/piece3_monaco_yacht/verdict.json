@@ -1,0 +1,16 @@
+{
+  "piece": "YARDMARGIN",
+  "alert": false,
+  "fired_rules": [],
+  "wave_height_m": 0.42,
+  "wave_period_s": 3.8,
+  "precip_mm": 0.0,
+  "temp_c": 13.1,
+  "btc_usd": 49110,
+  "buyer_hold": false,
+  "eur_per_usd": 0.93502,
+  "risk_level": "LOW",
+  "decision": "Keep viewing window open and hold price; no discount",
+  "risk_killed": "Unneeded 10% discount that gives away about 1,200 EUR per package",
+  "next_action": "Re-read wave, temp and BTC proxy at next 6h window"
+}
