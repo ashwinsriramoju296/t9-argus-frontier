@@ -1,0 +1,33 @@
+{
+  "piece": "WATERSURGE",
+  "label": "simulated deployment",
+  "location": "Kuwait, 29.37N 47.98E",
+  "fetched_at_utc": "2026-12-26T09:32Z",
+  "nasa_power": {
+    "source": "NASA POWER daily point API v2.10.6",
+    "precip_mm_day": {"20261220": 0.0, "20261221": 0.0, "20261222": 0.0, "20261223": 0.0},
+    "t2m_c": {"20261223": 12.33},
+    "rh2m_pct": {"20261223": 43.67},
+    "solar_kwh_m2_day": {"20261221": 3.5909}
+  },
+  "open_meteo": {
+    "source": "Open-Meteo forecast API",
+    "time": "2026-12-26T09:30",
+    "temp_c": 19.8,
+    "rh_pct": 36,
+    "precip_mm": 0.0,
+    "wind_kmh": 4.1
+  },
+  "air_quality": {
+    "source": "Open-Meteo air quality API",
+    "time": "2026-12-26T09:00",
+    "pm2_5_ug_m3": 68.7,
+    "pm10_ug_m3": 74.0,
+    "dust_ug_m3": 6.0
+  },
+  "world_bank": {
+    "freshwater_withdrawals_bcm_2022": 0.7701,
+    "electricity_access_pct_2024": 100.0,
+    "fx_kwd_per_usd_2025": 0.306454776
+  }
+}
