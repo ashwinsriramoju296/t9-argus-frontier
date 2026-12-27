@@ -13,7 +13,7 @@ def write(res, meta, root, here):
         "- Marine: %s. Licence: %s. URL: %s. Rows got: %s. Pull UTC: %s.\n"
         "- Wind: %s. Licence: %s. URL: %s. Rows got: %s. Pull UTC: %s.\n"
         "- Thresholds: OPEN hour when wave <= %s m AND swell <= %s m AND wind <= %s km/h AND gust <= %s km/h.\n"
-        "- Today %s window: %s UTC. Open hours: %s. Blocked hours: %s. Mode: %s. Null wave rows: 0.\n\n"
+        "- Today %s window: %s. Open hours: %s. Blocked hours: %s. Mode: %s. Null wave rows: 0.\n\n"
         "## Result, risk, next deployment\n"
         "- Result: window_open=%s. Reason: %s. Decision: %s.\n"
         "- Fallback: %s.\n"
