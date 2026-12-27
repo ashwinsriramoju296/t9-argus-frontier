@@ -1,0 +1,24 @@
+{
+ "piece": "KWT-SATCOM-LINK",
+ "label": "simulated deployment",
+ "country": "Kuwait",
+ "industry": "Radar Systems / Satellite Communications",
+ "currency": "KWD",
+ "thresholds": {
+  "margin_fire_db": 3.0,
+  "kp_fire": 4.0,
+  "precip_fire_mm": 5.0,
+  "required_cn_db": 11.0,
+  "rain_db_per_mm_h": 0.6,
+  "fade_cap_db": 12.0,
+  "interference_db_per_kp": 1.5
+ },
+ "fire_rule": "FIRE when margin_db < 3.0 OR Kp >= 4.0 OR precip >= 5.0 mm/h.",
+ "money": {
+  "buyer_archetype": "Satellite communications and radar operations lead at a Kuwait national telecom and defence electronics operator (archetype)",
+  "price_kwd_per_year": 2400,
+  "expansion_department": "Network operations to RF spectrum planning",
+  "mcps_used": ["GitHub", "Notion"],
+  "data_mcps": "public HTTP APIs: NOAA SWPC and Open-Meteo"
+ }
+}
