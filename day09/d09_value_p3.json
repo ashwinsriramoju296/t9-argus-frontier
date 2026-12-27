@@ -1,0 +1,22 @@
+{
+ "piece": "MON-MARINE-WINDOW",
+ "label": "simulated deployment",
+ "country": "Monaco",
+ "industry": "Yacht / Deep Sea",
+ "currency": "EUR",
+ "date": "2026-12-27",
+ "thresholds": {
+  "wave_open_max_m": 0.45,
+  "swell_open_max_m": 0.40,
+  "wind_open_max_kmh": 10.0,
+  "gust_open_max_kmh": 20.0
+ },
+ "rule": "OPEN hour when wave <= 0.45 m AND swell <= 0.40 m AND wind <= 10 km/h AND gust <= 20 km/h. Fallback on marine gap: wind-only gate, mark DEGRADED.",
+ "money": {
+  "buyer_archetype": "Yacht charter and deep-sea survey operations manager in Monaco (archetype)",
+  "price_eur_per_year": 4200,
+  "expansion_department": "Marine operations to insurance underwriting",
+  "mcps_used": ["GitHub", "Notion"],
+  "data_mcps": "public HTTP APIs: Open-Meteo marine and forecast"
+ }
+}
