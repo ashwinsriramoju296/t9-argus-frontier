@@ -1,0 +1,20 @@
+{
+ "piece": "BHR-BIO-BATCH-GATE",
+ "label": "simulated deployment",
+ "country": "Bahrain",
+ "industry": "Bio Instrumentation / Manufacturing",
+ "currency": "BHD",
+ "thresholds": {
+  "temp_max_c": 25.0,
+  "rh_max_pct": 80.0,
+  "flag_rate_fire_pct": 10.0
+ },
+ "fire_rule": "Flag an hourly batch row when temp > 25 C OR RH > 80 pct. HOLD when flag rate > 10 pct.",
+ "money": {
+  "buyer_archetype": "Quality manager at a Bahrain bio instrument manufacturing laboratory (archetype)",
+  "price_bhd_per_year": 1250,
+  "expansion_department": "QC batch gate to cold-chain monitoring",
+  "mcps_used": ["GitHub", "Notion"],
+  "data_mcps": "public HTTP API: Open-Meteo"
+ }
+}
