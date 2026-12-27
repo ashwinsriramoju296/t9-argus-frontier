@@ -1,0 +1,12 @@
+{
+  "uid": "argus-d09-frontier",
+  "title": "ARGUS Day 09 Frontier Deploy (simulated deployment)",
+  "schemaVersion": 39,
+  "panels": [
+    {"type": "stat", "title": "Kuwait link margin dB", "targets": [{"refId": "A", "expr": "argus_d09_kwt_margin_db"}]},
+    {"type": "stat", "title": "Kuwait Kp index", "targets": [{"refId": "A", "expr": "argus_d09_kwt_kp"}]},
+    {"type": "stat", "title": "Bahrain batch flag rate pct", "targets": [{"refId": "A", "expr": "argus_d09_bhr_flag_rate_pct"}]},
+    {"type": "stat", "title": "Monaco open window hours", "targets": [{"refId": "A", "expr": "argus_d09_mon_open_hours"}]},
+    {"type": "table", "title": "Agent status", "targets": [{"refId": "A", "expr": "argus_d09_agent_status"}]}
+  ]
+}
