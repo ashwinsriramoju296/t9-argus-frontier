@@ -18,7 +18,7 @@ Country: EU. Industry: Rail / Transport. Fusion: Rail / Transport + Energy / Uti
 
 ## Money and ROI
 - Buyer: Network planning and investment lead at an EU rail operator or transport authority (archetype). Price: 6400 EUR/year. Expansion: Network planning to depot energy procurement.
-- ROI: Payback if one deferred corridor capacity tranche avoids more than 6400 EUR/year in holding and re-tenté cost (stated assumption).
+- ROI: Payback if one deferred corridor capacity tranche avoids more than 6400 EUR/year in holding and re-tender cost (stated assumption).
 - MCPs used: GitHub, Notion, Canva.
 
 ## Thinking skills (12)
