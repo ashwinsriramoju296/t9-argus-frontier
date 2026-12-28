@@ -1,0 +1,13 @@
+{
+ "uid": "argus-d10",
+ "title": "ARGUS Track 9 day10 - simulated deployment panels (not live)",
+ "schemaVersion": 39,
+ "panels": [
+  {"id": 1, "type": "stat", "title": "KWT berth open hours (24h)",
+   "targets": [{"refId": "A", "rawSql": "select count(*) from d10_kwt_open_hours"}]},
+  {"id": 2, "type": "stat", "title": "BHR dust flag rate pct",
+   "targets": [{"refId": "A", "rawSql": "select flag_rate_pct from d10_bhr_dust_gate"}]},
+  {"id": 3, "type": "table", "title": "EU rail recovery ratio vs 2019-Q2",
+   "targets": [{"refId": "A", "rawSql": "select * from d10_eu_rail_recovery"}]}
+ ]
+}
