@@ -1,0 +1,23 @@
+{
+ "piece": "BHR-DUST-SITE-GATE",
+ "label": "simulated deployment",
+ "country": "Bahrain",
+ "industry": "Construction / Engineering",
+ "currency": "BHD",
+ "date": "2026-12-28",
+ "fusion": "Construction / Engineering + Facilities Management + Insurance / Risk",
+ "thresholds": {
+  "pm10_fire_ugm3": 50.0,
+  "dust_fire_ugm3": 20.0,
+  "flag_rate_fire_pct": 15.0
+ },
+ "rule": "Flag an hour when pm10 > 50 ug/m3 OR dust > 20 ug/m3. HOLD outdoor works when flag rate > 15 pct.",
+ "money": {
+  "buyer_archetype": "Site and HSE manager at a Bahrain civil construction contractor (archetype)",
+  "price_bhd_per_year": 1450,
+  "expansion_department": "Site HSE gate to tower facilities management",
+  "roi": "Payback if one avoided dust-stop shift and HSE incident avoids more than 1450 BHD/year in idle plant and insurance loading (stated assumption).",
+  "mcps_used": ["GitHub", "Notion", "Canva"],
+  "data_mcps": "public HTTP API: Open-Meteo air quality"
+ }
+}
