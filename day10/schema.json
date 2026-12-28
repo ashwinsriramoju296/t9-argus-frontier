@@ -1,0 +1,29 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "ARGUS Track 9 day10 agent log (simulated deployment)",
+ "type": "object",
+ "required": ["piece", "label", "agent_count", "steps"],
+ "properties": {
+  "piece": {"type": "string"},
+  "label": {"const": "simulated deployment"},
+  "agent_count": {"type": "integer", "minimum": 7},
+  "steps": {
+   "type": "array", "minItems": 7,
+   "items": {
+    "type": "object",
+    "required": ["turn", "agent", "role", "input", "action", "output", "status", "mcp_used"],
+    "properties": {
+     "turn": {"type": "integer"},
+     "agent": {"type": "string"},
+     "role": {"type": "string"},
+     "input": {"type": "object"},
+     "action": {"type": "string"},
+     "output": {"type": "object"},
+     "mcp_used": {"type": "string"},
+     "status": {"enum": ["PASS", "FAIL"]},
+     "handoff_to": {"type": "string"}
+    }
+   }
+  }
+ }
+}
