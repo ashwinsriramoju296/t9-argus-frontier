@@ -1,0 +1,23 @@
+{
+ "piece": "KWT-PORT-BERTH-GATE",
+ "label": "simulated deployment",
+ "country": "Kuwait",
+ "industry": "Ports / Logistics",
+ "currency": "KWD",
+ "date": "2026-12-28",
+ "fusion": "Ports / Logistics + Shipping / Maritime + Energy / Utilities",
+ "thresholds": {
+  "wave_open_max_m": 0.45,
+  "wind_open_max_kmh": 15.0,
+  "gust_open_max_kmh": 25.0
+ },
+ "rule": "OPEN hour when wave <= 0.45 m AND wind <= 15 km/h AND gust <= 25 km/h. Null wave falls back to wind gate and marks DEGRADED.",
+ "money": {
+  "buyer_archetype": "Berth and marine operations manager at a Kuwait commercial port operator (archetype)",
+  "price_kwd_per_year": 1850,
+  "expansion_department": "Berth scheduling to marine pilot dispatch",
+  "roi": "Payback if one avoided unsafe berthing move saves more than 1850 KWD/year in demurrage and standby cost (stated assumption).",
+  "mcps_used": ["GitHub", "Notion", "Canva"],
+  "data_mcps": "public HTTP APIs: Open-Meteo marine and forecast"
+ }
+}
