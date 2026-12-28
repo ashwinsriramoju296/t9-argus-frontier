@@ -1,0 +1,24 @@
+{
+ "piece": "EU-RAIL-RECOVERY-GATE",
+ "label": "simulated deployment",
+ "country": "EU",
+ "industry": "Rail / Transport",
+ "currency": "EUR",
+ "quarter": "2026-Q2",
+ "baseline_quarter": "2019-Q2",
+ "countries": ["DE", "FR", "ES", "IT"],
+ "fusion": "Rail / Transport + Energy / Utilities + Real Estate / Infrastructure",
+ "thresholds": {
+  "recovery_min": 1.0,
+  "strong_min": 1.05
+ },
+ "rule": "A market is RECOVERED when passengers (THS_PAS) and passenger-km (MIO_PKM) are both >= 1.00 x the 2019-Q2 baseline. STRONG when both >= 1.05.",
+ "money": {
+  "buyer_archetype": "Network planning and investment lead at an EU rail operator or transport authority (archetype)",
+  "price_eur_per_year": 6400,
+  "expansion_department": "Network planning to depot energy procurement",
+  "roi": "Payback if one deferred corridor capacity tranche avoids more than 6400 EUR/year in holding and re-tender cost (stated assumption).",
+  "mcps_used": ["GitHub", "Notion", "Canva"],
+  "data_mcps": "public HTTP API: Eurostat dissemination API"
+ }
+}
