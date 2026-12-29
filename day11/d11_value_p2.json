@@ -1,0 +1,24 @@
+{
+ "piece": "BHR-EDGE-THERMAL-RISK",
+ "label": "simulated deployment",
+ "country": "Bahrain",
+ "industry": "Hardware / IoT / VLSI / Chip Design",
+ "currency": "BHD",
+ "date": "2026-12-29",
+ "fusion": "Hardware / IoT / VLSI / Chip Design + Manufacturing / Predictive Maintenance + Energy / Utilities",
+ "thresholds": {
+  "gap_max_k": 8.6,
+  "rpm_max": 1380,
+  "heat_stress_c": 30.0,
+  "adversarial_proc_shift_k": 0.5
+ },
+ "rule": "Predict machine failure when process minus air temperature gap < 8.6 K and rotational speed < 1380 rpm. Live Manama mean tmax shifts air and process together, so the gap stays the same. Heat-stress day when daily tmax >= 30 C.",
+ "money": {
+  "buyer_archetype": "Edge hardware reliability lead at a Bahrain IoT device maker (archetype)",
+  "price_bhd_per_year": 2900,
+  "expansion_department": "Reliability gate to field maintenance dispatch and RMA triage",
+  "roi": "Payback if one avoided edge unit thermal failure or false RMA per site saves more than 2900 BHD/year in replacement and truck-roll cost (stated assumption).",
+  "mcps_used": ["GitHub", "Notion", "Slack", "Linear", "Jira", "Google Sheets", "Kaggle read", "Hugging Face read", "Grafana read", "Canva"],
+  "data_mcps": "public HTTP APIs: Open-Meteo archive; UCI AI4I 2020 zip"
+ }
+}
