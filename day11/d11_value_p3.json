@@ -1,0 +1,24 @@
+{
+ "piece": "EU-NUCLEAR-CARBON-BOARD",
+ "label": "simulated deployment",
+ "country": "EU (France)",
+ "industry": "Nuclear",
+ "currency": "EUR",
+ "date": "2026-12-29",
+ "fusion": "Nuclear + Energy / Utilities + ESG / Carbon Accounting",
+ "thresholds": {
+  "window_start": "2025-12-01",
+  "drop_yoy_pct": -5.0,
+  "alert_months": 1,
+  "intensity_cap": 60.0
+ },
+ "rule": "Drop month when nuclear generation YoY change <= -5 pct. Alert when at least 1 drop month in the last 12 and the latest month is a drop month. Carbon panel shows total generation emissions intensity.",
+ "money": {
+  "buyer_archetype": "Nuclear fleet generation planning head at an EU utility (archetype)",
+  "price_eur_per_year": 7500,
+  "expansion_department": "Generation planning to carbon reporting and ESG disclosure",
+  "roi": "Payback if one avoided unplanned nuclear output shortfall or one cleaner monthly carbon disclosure saves more than 7500 EUR/year in trading and reporting cost (stated assumption).",
+  "mcps_used": ["GitHub", "Notion", "Slack", "Linear", "Jira", "Google Sheets", "Google Docs", "Canva", "Sentry read", "PostHog read"],
+  "data_mcps": "public HTTP download: Ember monthly electricity CSV (Europe)"
+ }
+}
