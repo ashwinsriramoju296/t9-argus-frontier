@@ -1,0 +1,15 @@
+{
+ "uid": "argus-d11",
+ "title": "ARGUS Track 9 day11 - simulated deployment panels (not live, BLOCKED-TOOL)",
+ "schemaVersion": 39,
+ "panels": [
+  {"id": 1, "type": "stat", "title": "KWT radar duct alarm hours (DRI >= 1.2)",
+   "targets": [{"refId": "A", "rawSql": "select alarm_count, peak, peak_dri from d11_kwt_radar_duct"}]},
+  {"id": 2, "type": "stat", "title": "KWT super-refractive hours (second metric, N >= 330)",
+   "targets": [{"refId": "A", "rawSql": "select super_refractive_hours, drift from d11_kwt_radar_duct"}]},
+  {"id": 3, "type": "stat", "title": "BHR edge thermal failure recall and lift",
+   "targets": [{"refId": "A", "rawSql": "select recall, lift, base_rate, heat_stress_count from d11_bhr_edge_thermal"}]},
+  {"id": 4, "type": "table", "title": "EU nuclear output drop months and share",
+   "targets": [{"refId": "A", "rawSql": "select latest_month, latest_share_pct, drop_months from d11_eu_nuclear_board"}]}
+ ]
+}
