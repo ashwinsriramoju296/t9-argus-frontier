@@ -1,0 +1,19 @@
+{
+ "title": "ARGUS Track 9 day12",
+ "uid": "argus-t9-d12",
+ "schemaVersion": 39,
+ "version": 1,
+ "tags": ["argus", "track9", "day12", "simulated-deployment"],
+ "panels": [
+  {"id": 1, "type": "stat", "title": "KWT dust no-go hours", "gridPos": {"x": 0, "y": 0, "w": 8, "h": 6},
+   "targets": [{"refId": "A", "expr": "kwt_dust_nogo_hours"}]},
+  {"id": 2, "type": "stat", "title": "BHR stress alert", "gridPos": {"x": 8, "y": 0, "w": 8, "h": 6},
+   "targets": [{"refId": "A", "expr": "bhr_property_stress_alert"}]},
+  {"id": 3, "type": "stat", "title": "MON open charter hours", "gridPos": {"x": 16, "y": 0, "w": 8, "h": 6},
+   "targets": [{"refId": "A", "expr": "mon_charter_open_hours"}]},
+  {"id": 4, "type": "timeseries", "title": "Kuwait PM10 ug/m3", "gridPos": {"x": 0, "y": 6, "w": 12, "h": 8},
+   "targets": [{"refId": "A", "expr": "kwt_pm10_ugm3"}]},
+  {"id": 5, "type": "timeseries", "title": "Monaco wave m and gust km/h", "gridPos": {"x": 12, "y": 6, "w": 12, "h": 8},
+   "targets": [{"refId": "A", "expr": "mon_wave_m"}, {"refId": "B", "expr": "mon_gust_kmh"}]}
+ ]
+}
