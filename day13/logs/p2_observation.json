@@ -1,0 +1,1 @@
+{"piece":"BHR-SOC-THERMAL-YIELD","date":"2026-12-31","label":"simulated deployment","agent":"Observation Agent","step":{"turn":4,"agent":"Observation Agent","input":{"piece":"BHR-SOC-THERMAL-YIELD","date":"2026-12-31"},"output":{"flag_days":3,"alert":true,"alert_latest":true,"run_twice":"identical"},"mcp_used":"Grafana read / PostHog read","status":"PASS"}}
