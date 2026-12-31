@@ -1,0 +1,19 @@
+{
+ "title": "ARGUS Track 9 day13",
+ "uid": "argus-t9-d13",
+ "schemaVersion": 39,
+ "version": 1,
+ "tags": ["argus", "track9", "day13", "simulated-deployment"],
+ "panels": [
+  {"id": 1, "type": "stat", "title": "KWT satellite fade hours", "gridPos": {"x": 0, "y": 0, "w": 8, "h": 6},
+   "targets": [{"refId": "A", "expr": "kwt_satcom_fade_hours"}]},
+  {"id": 2, "type": "stat", "title": "BHR SoC derate days", "gridPos": {"x": 8, "y": 0, "w": 8, "h": 6},
+   "targets": [{"refId": "A", "expr": "bhr_soc_derate_days"}]},
+  {"id": 3, "type": "stat", "title": "EU peak Kp", "gridPos": {"x": 16, "y": 0, "w": 8, "h": 6},
+   "targets": [{"refId": "A", "expr": "eu_geomaq_peak_kp"}]},
+  {"id": 4, "type": "timeseries", "title": "Kuwait dust ug/m3", "gridPos": {"x": 0, "y": 6, "w": 12, "h": 8},
+   "targets": [{"refId": "A", "expr": "kwt_dust_ugm3"}]},
+  {"id": 5, "type": "timeseries", "title": "EU Kp index", "gridPos": {"x": 12, "y": 6, "w": 12, "h": 8},
+   "targets": [{"refId": "A", "expr": "eu_kp_index"}]}
+ ]
+}
