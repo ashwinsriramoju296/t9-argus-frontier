@@ -1,0 +1,69 @@
+{
+ "version": "1.0",
+ "class": "dataset",
+ "label": "Primary energy consumption",
+ "source": "Eurostat",
+ "updated": "2026-12-16",
+ "value": {
+  "0": 53.7,
+  "1": 76.6,
+  "2": 3.0
+ },
+ "id": [
+  "freq",
+  "unit",
+  "geo",
+  "time"
+ ],
+ "size": [
+  1,
+  3,
+  1,
+  1
+ ],
+ "dimension": {
+  "freq": {
+   "label": "Time frequency",
+   "category": {
+    "label": {
+     "A": "Annual"
+    }
+   }
+  },
+  "unit": {
+   "label": "Unit of measure",
+   "category": {
+    "label": {
+     "MTOE": "Million tonnes of oil equivalent",
+     "I05": "Index, 2005=100",
+     "TOE_HAB": "Tonnes of oil equivalent (TOE) per capita"
+    },
+    "index": {
+     "MTOE": 0,
+     "I05": 1,
+     "TOE_HAB": 2
+    }
+   }
+  },
+  "geo": {
+   "label": "Geopolitical entity (reporting)",
+   "category": {
+    "label": {
+     "NL": "Netherlands"
+    }
+   }
+  },
+  "time": {
+   "label": "Time",
+   "category": {
+    "label": {
+     "2023": "2023"
+    }
+   }
+  }
+ },
+ "extension": {
+  "datasetId": "sdg_07_10",
+  "status": "OK"
+ }
+}
