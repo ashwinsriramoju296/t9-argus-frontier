@@ -1,0 +1,9 @@
+{
+ "title": "ARGUS Track 9 day14 (simulated deployment)",
+ "panels": [
+  {"title": "P1 Kuwait marine wave gate", "type": "timeseries"},
+  {"title": "P2 Bahrain aerospace solar gate", "type": "timeseries"},
+  {"title": "P3 EU renewable metals gate", "type": "timeseries"}
+ ],
+ "note": "No Grafana instance reachable; dashboard JSON committed as proof (BLOCKED-TOOL)."
+}
