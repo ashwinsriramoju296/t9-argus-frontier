@@ -1,0 +1,17 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "ARGUS Track 9 day14 agent log (simulated deployment)",
+ "type": "array",
+ "minItems": 7,
+ "items": {
+  "type": "object",
+  "required": ["turn", "agent", "status", "mcp_used", "output"],
+  "properties": {
+   "turn": {"type": "integer"},
+   "agent": {"enum": ["Chief Agent", "Research Agent", "Data Agent", "Model Agent", "Build Agent", "Observe Agent", "Creative Agent"]},
+   "status": {"enum": ["PASS", "FAIL"]},
+   "mcp_used": {"type": "string"},
+   "output": {"type": "object"}
+  }
+ }
+}
