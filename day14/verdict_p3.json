@@ -1,0 +1,20 @@
+{
+ "piece": "EU-RENEW-METALS-MFG-GATE",
+ "rows": 3,
+ "gate_flag": true,
+ "alert": true,
+ "mtoe": 53.7,
+ "index05": 76.6,
+ "toe_hab": 3.0,
+ "first": "2023",
+ "last": "2023",
+ "threshold_toe_hab": 3.0,
+ "unit": "MTOE, index 2005=100, TOE per capita",
+ "insight": "Netherlands primary energy 53.7 MTOE in 2023 (index 76.6 vs 2005, 3.0 TOE per capita): per-capita load at or above the 3.0 watch line",
+ "decision": "Hold the renewable build-out and metals buy at the current pace and re-check per-capita consumption before adding factory load.",
+ "risk_killed": "A metals shortfall stop from a misread energy trend",
+ "sub_service_id": "ARGUS-SS-P45",
+ "roi": "Payback if one metals shortfall stop (EUR 95k) and one idle factory week (EUR 40k) save more than 5400 EUR/year (stated assumption).",
+ "outreach": "Lead with the Netherlands 2023 primary energy: per-capita load at or above the 3.0 watch line. Offer a two-week pilot on the sourcing log.",
+ "next_deployment": "P43 Kuwait marine gate next cycle"
+}
