@@ -1,0 +1,40 @@
+{
+ "pull_utc": "2027-01-01T04:48:36Z",
+ "date": "2027-01-01",
+ "sources": {
+  "kwt_marine": {
+   "dataset": "Open-Meteo marine API, Kuwait City coast 29.3759N 47.9774E",
+   "licence": "CC BY 4.0 (Open-Meteo)",
+   "unit": "m, s",
+   "url": "https://marine-api.open-meteo.com/v1/marine?latitude=29.3759&longitude=47.9774&hourly=wave_height,wave_period,swell_wave_height&past_days=1&forecast_days=1&timezone=UTC",
+   "rows": 48,
+   "valid": true,
+   "pull_utc": "2027-01-01T04:48:36Z",
+   "status": "OK",
+   "path": "live/kwt_marine.json"
+  },
+  "bhr_power": {
+   "dataset": "NASA POWER daily API, Bahrain 26.03N 50.51E, all-sky surface shortwave",
+   "licence": "NASA POWER open data (CC BY 4.0)",
+   "unit": "kWh/m2/day, C",
+   "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN,T2M&community=RE&longitude=50.51&latitude=26.03&start=20261225&end=20261231&format=JSON",
+   "rows": 3,
+   "valid": true,
+   "pull_utc": "2027-01-01T04:48:36Z",
+   "status": "OK",
+   "path": "live/bhr_power.json"
+  },
+  "eu_eurostat": {
+   "dataset": "Eurostat sdg_07_10 primary energy consumption, Netherlands 2023",
+   "licence": "Eurostat (free re-use with attribution)",
+   "unit": "MTOE, index, TOE per capita",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sdg_07_10?format=JSON&lang=EN&geo=NL&time=2023",
+   "rows": 3,
+   "valid": true,
+   "pull_utc": "2027-01-01T04:48:36Z",
+   "status": "OK",
+   "path": "live/eu_eurostat.json"
+  }
+ },
+ "failed": []
+}
